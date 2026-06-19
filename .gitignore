@@ -1,0 +1,12 @@
+*.s9pk
+startos/*.js
+node_modules/
+.DS_Store
+.vscode/
+docker-images
+javascript
+ncc-cache
+
+# Workspace AI tooling — not part of the package
+ai-service-packaging/
+.claude/

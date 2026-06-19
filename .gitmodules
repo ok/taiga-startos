@@ -1,0 +1,3 @@
+[submodule "taiga-docker"]
+	path = taiga-docker
+	url = https://github.com/taigaio/taiga-docker.git
